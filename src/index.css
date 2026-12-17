@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Instrument Sans', sans-serif;
+    background-color: #FDFBF7;
+    color: #2C2825;
+    overflow-x: hidden;
+  }
+}
+
+.font-serif {
+  font-family: 'Instrument Serif', serif;
+}
+
+.font-sans {
+  font-family: 'Instrument Sans', sans-serif;
+}
+
+/* Custom scrollbar & smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Pulse animation for floating whatsapp */
+@keyframes pulse-subtle {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 6px 25px rgba(37, 211, 102, 0.6);
+  }
+}
+
+.whatsapp-float-pulse {
+  animation: pulse-subtle 2.5s infinite ease-in-out;
+}
